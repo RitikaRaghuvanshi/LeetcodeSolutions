@@ -14,6 +14,7 @@ public:
                 mp[nums2[i]]=s.top();
             }
             s.push(nums2[i]);
+
         }
         vector<int>ans;
         for(int i =0;i<nums1.size();i++){
